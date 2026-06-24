@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+                                       <!-- parallel execution -->
+
+<suite name="Suite" parallel="tests">
+                                      <!-- serial execution -->
+                                      
+  <test thread-count="5" name="chromeTest">
+   <parameter name="browser" value="chrome"/>                                     <!-- to pass browser name -->
+    <classes>
+      <class name="Parameterization.Parallel_Testing"/> 
+    </classes>
+  </test> <!-- Test -->
+   
+   
+  <test thread-count="5" name="edgeTest">  
+   <parameter name="browser" value="edge"/>                                     <!-- to pass browser name -->  
+    <classes>
+      <class name="Parameterization.Parallel_Testing"/>      
+    </classes>
+  </test> <!-- Test -->
+  
+  
+  <test thread-count="5" name="firefoxTest">  
+   <parameter name="browser" value="firefox"/>                                     <!-- to pass browser name --> 
+    <classes>
+      <class name="Parameterization.Parallel_Testing"/>      
+    </classes>
+  </test> <!-- Test -->
+  
+</suite> <!-- Suite -->
